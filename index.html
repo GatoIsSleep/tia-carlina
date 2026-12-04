@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tía Carlina · Carta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Caveat:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --verde: #2e8b4e;
+    --amarillo: #f0b429;
+    --crema: #f8f0e1;
+    --tinta: #2a2120;
+    --rojo: #c8402c;
+    --cafe: #8a5a3c;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: 'Nunito', system-ui, sans-serif;
+    color: var(--tinta);
+    background-color: var(--verde);
+    /* lunares amarillos y blancos, como el borde de la carta */
+    background-image:
+      radial-gradient(ellipse 7px 9px at 50% 50%, var(--amarillo) 98%, transparent 100%),
+      radial-gradient(circle 4px at 50% 50%, #fff 98%, transparent 100%);
+    background-size: 52px 52px, 52px 52px;
+    background-position: 0 0, 26px 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+  }
+  .carta {
+    width: 100%;
+    max-width: 760px;
+    background: var(--crema);
+    border-radius: 22px;
+    padding: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+  }
+  .marco {
+    border: 2px solid var(--verde);
+    padding: 40px 28px 30px;
+    text-align: center;
+  }
+  .logo { width: 96px; height: auto; display: block; margin: 0 auto 8px; }
+  h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 600;
+    font-size: clamp(44px, 9vw, 72px);
+    line-height: 1;
+    margin: 0;
+  }
+  .sub {
+    color: var(--rojo);
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    font-size: clamp(12px, 2.4vw, 17px);
+    margin: 10px 0 18px;
+  }
+  .script {
+    font-family: 'Caveat', cursive;
+    color: var(--rojo);
+    font-size: clamp(40px, 8vw, 62px);
+    line-height: 1;
+    margin: 0 0 6px;
+  }
+  .pregunta {
+    color: var(--cafe);
+    font-weight: 700;
+    font-size: 17px;
+    margin: 0 0 28px;
+    line-height: 1.5;
+  }
+  .idiomas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 16px;
+  }
+  .idioma {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 10px 16px;
+    background: #fffaf1;
+    border: 2px dashed rgba(46,139,78,.45);
+    border-radius: 16px;
+    text-decoration: none;
+    color: var(--tinta);
+    transition: transform .15s, border-color .15s, box-shadow .15s;
+  }
+  .idioma:hover, .idioma:focus-visible {
+    transform: translateY(-4px) rotate(-1deg);
+    border-color: var(--verde);
+    border-style: solid;
+    box-shadow: 0 8px 18px rgba(0,0,0,.12);
+    outline: none;
+  }
+  .idioma svg {
+    width: 84px;
+    height: 56px;
+    border-radius: 8px;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,.25);
+  }
+  .nombre {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+    line-height: 1.1;
+  }
+  .etiqueta {
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+    background: var(--amarillo);
+    padding: 0 12px 2px;
+    border-radius: 6px;
+    transform: rotate(-3deg);
+  }
+  .pie {
+    margin-top: 32px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .idioma { transition: none; }
+    .idioma:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+<main class="carta">
+  <div class="marco">
+    <!-- Gallina del logo -->
+    <svg class="logo" viewBox="10 0 120 220" aria-hidden="true">
+      <circle cx="56" cy="18" r="9" fill="#c8402c"/>
+      <circle cx="68" cy="14" r="10" fill="#c8402c"/>
+      <circle cx="80" cy="18" r="9" fill="#c8402c"/>
+      <circle cx="68" cy="45" r="25" fill="#2a2120"/>
+      <circle cx="62" cy="42" r="3.5" fill="#fff"/>
+      <circle cx="75" cy="42" r="3.5" fill="#fff"/>
+      <polygon points="45,46 18,56 47,66" fill="#e5832a"/>
+      <circle cx="47" cy="77" r="6.5" fill="#c8402c"/>
+      <path d="M60 66 L76 66 L112 214 L88 214 L68 160 L48 214 L24 214 Z" fill="#2a2120" stroke="#2a2120" stroke-linejoin="round" stroke-width="5"/>
+      <circle cx="68" cy="190" r="11" fill="#f0b429"/>
+    </svg>
+
+    <h1>Tía Carlina</h1>
+    <p class="sub">Comida rápida · Papas caseras</p>
+
+    <p class="script">Nuestra carta</p>
+    <p class="pregunta">Elige tu idioma · Choose your language<br>Sprache wählen · Choisissez votre langue · Escolha seu idioma</p>
+
+    <nav class="idiomas">
+      <a class="idioma" href="carta/Carta-Tia-Carlina-ES.pdf">
+        <svg viewBox="0 0 3 2" aria-hidden="true" preserveAspectRatio="none">
+          <rect width="3" height="2" fill="#aa151b"/>
+          <rect y="0.5" width="3" height="1" fill="#f1bf00"/>
+        </svg>
+        <span class="nombre">Español</span>
+        <span class="etiqueta">Carta</span>
+      </a>
+
+      <a class="idioma" href="carta/Menu-Tia-Carlina-EN.pdf">
+        <svg viewBox="0 0 60 30" aria-hidden="true" preserveAspectRatio="none">
+          <clipPath id="uk"><path d="M0,0 v30 h60 v-30 z"/></clipPath>
+          <clipPath id="ukd"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+          <g clip-path="url(#uk)">
+            <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+            <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+            <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#ukd)" stroke="#c8102e" stroke-width="4"/>
+            <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+            <path d="M30,0 v30 M0,15 h60" stroke="#c8102e" stroke-width="6"/>
+          </g>
+        </svg>
+        <span class="nombre">English</span>
+        <span class="etiqueta">Menu</span>
+      </a>
+
+      <a class="idioma" href="carta/Cardapio-Tia-Carlina-PT.pdf">
+        <svg viewBox="0 0 20 14" aria-hidden="true" preserveAspectRatio="none">
+          <rect width="20" height="14" fill="#009c3b"/>
+          <polygon points="10,1.7 18.3,7 10,12.3 1.7,7" fill="#ffdf00"/>
+          <circle cx="10" cy="7" r="3.5" fill="#002776"/>
+          <path d="M6.6,6.3 Q10,5.2 13.4,7.6" stroke="#fff" stroke-width="0.6" fill="none"/>
+        </svg>
+        <span class="nombre">Português</span>
+        <span class="etiqueta">Cardápio</span>
+      </a>
+
+      <a class="idioma" href="carta/Carte-Tia-Carlina-FR.pdf">
+        <svg viewBox="0 0 3 2" aria-hidden="true" preserveAspectRatio="none">
+          <rect width="1" height="2" fill="#002395"/>
+          <rect x="1" width="1" height="2" fill="#fff"/>
+          <rect x="2" width="1" height="2" fill="#ed2939"/>
+        </svg>
+        <span class="nombre">Français</span>
+        <span class="etiqueta">Carte</span>
+      </a>
+
+      <a class="idioma" href="carta/Speisekarte-Tia-Carlina-DE.pdf">
+        <svg viewBox="0 0 5 3" aria-hidden="true" preserveAspectRatio="none">
+          <rect width="5" height="1" fill="#000"/>
+          <rect y="1" width="5" height="1" fill="#dd0000"/>
+          <rect y="2" width="5" height="1" fill="#ffce00"/>
+        </svg>
+        <span class="nombre">Deutsch</span>
+        <span class="etiqueta">Speisekarte</span>
+      </a>
+    </nav>
+
+    <div class="pie">
+      Victor Larenas 595, Puerto Natales<br>
+      (61) 241 4761 · Abierto todos los días · cierra a las 23:00
+    </div>
+  </div>
+</main>
+</body>
+</html>
