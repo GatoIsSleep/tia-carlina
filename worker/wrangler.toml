@@ -1,0 +1,8 @@
+name = "tia-carlina-visitas"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tia-carlina-visitas"
+database_id = "e0228975-f43a-4042-b5ce-a2afd516f8e5"
